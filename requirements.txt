@@ -1,0 +1,15 @@
+# 运行依赖（Python 3.10+，已在 3.10 / 3.11 上验证）
+#
+# 说明：语音识别走 funasr-onnx（ONNX 推理），不需要 PyTorch，
+# 打包后的 exe 因此小一个数量级。numpy 上限来自 funasr-onnx 的约束。
+PySide6-Essentials>=6.6
+sounddevice>=0.4.6
+soundfile>=0.12.1
+numpy>=1.24,<=1.26.4
+rapidfuzz>=3.6
+pypinyin>=0.51
+onnxruntime>=1.17
+funasr-onnx>=0.4.9
+
+# 打包依赖（仅构建 exe 时需要）
+pyinstaller>=6.3
